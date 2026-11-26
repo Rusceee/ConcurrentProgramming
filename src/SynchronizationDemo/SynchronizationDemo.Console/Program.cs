@@ -10,6 +10,7 @@ while (!termina)
     Console.WriteLine();
     Console.WriteLine("=== SYNCHRONIZATION DEMO ===");
     Console.WriteLine("1. Semaforo");
+    Console.WriteLine("1. Producer consumer");
     Console.WriteLine("0. Esci");
     Console.Write("Scelta: ");
 
